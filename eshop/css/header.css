@@ -1,0 +1,65 @@
+
+html{
+    background-color:#5171a1;
+    
+}
+header{
+    font-family: 'Roboto', sans-serif;
+    margin-top: -22px;
+    margin-left: -8px;
+    margin-right: -8px;
+    background:#514e57;
+}
+
+button{float:right;
+    width: 50px;
+    height: 50px;
+    
+    background-image: url('https://i.pinimg.com/originals/74/ab/48/74ab48240e34df5e05a398e997a42b0e.png');
+    background-size: 50px,50px;
+    background-color: #514e57;
+    border-color: #514e57;
+
+}
+#img{
+    width: 30px;
+    height: 30px;
+    
+    
+    
+}
+
+ul {
+  display: flex;
+  justify-content: right;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333;
+}
+
+li {
+  float: right;
+}
+
+li a {
+  display: flex;
+  color: white;
+  text-align: center;
+  padding: 10px 10px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #000000;
+}
+
+#logo{
+    width: 100px;
+    height: 100px;
+}
+h1{
+    text-align: center;
+    color: cornsilk ;
+}
