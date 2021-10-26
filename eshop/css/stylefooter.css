@@ -1,0 +1,32 @@
+.fa {
+    padding: 20px;
+    font-size: 30px;
+    width: 50px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.fa:hover {
+    opacity: 0.7;
+}
+
+.fa-facebook {
+    background: #3B5998;
+    color: white;
+}
+
+.fa-twitter {
+    background: #55ACEE;
+    color: white;
+}
+
+footer{
+    font-family: 'Roboto', sans-serif;
+    color:floralwhite;
+    margin-left: -8px;
+    position:absolute;
+    bottom:0;
+    background:#514e57;
+    width:100%;
+
+}
