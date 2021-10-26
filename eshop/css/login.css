@@ -1,0 +1,22 @@
+body{
+    background-color: #514e57;
+    font-family: monospace,serif;
+    letter-spacing: 0.05em;
+    color:white;    
+}
+
+h1{
+    text-align: center;
+}
+.form{
+    text-align: center;
+    justify-content: center;
+    display: flex;
+}
+fieldset{
+    border:10px inset rgb(30, 111, 165);
+    width: 400px;
+    margin: auto;
+
+}
+a{color:white}
