@@ -1,0 +1,17 @@
+#img{
+    width: 430px;
+    height: 330px;
+    
+    background-image: url("https://cdn.discordapp.com/attachments/473468257626488852/902547021049778286/product.png");
+    background-size: 430px,330px;
+  
+    border-color: #514e57;
+}
+.container{
+    padding: 0;
+    display: grid;
+    align-items: center;
+    grid-template-columns: repeat(auto-fit,minmax(450px,1fr));
+    grid-column-gap:10px ;
+    grid-row-gap: 10px;
+}
