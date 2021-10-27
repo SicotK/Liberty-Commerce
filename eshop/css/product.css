@@ -3,7 +3,10 @@ html, body {
     height: 100%;
     width: 100%;
     margin: 0;
-    font-family: 'Roboto', sans-serif;
+    font-family: monospace,serif;
+    letter-spacing: 0.05em;
+    background: #43484D;
+    
   }
    
   .container {
@@ -17,6 +20,7 @@ html, body {
 .left-column {
     width: 65%;
     position: relative;
+    
   }
    
   .right-column {
@@ -54,6 +58,6 @@ html, body {
   .product-description p {
     font-size: 16px;
     font-weight: 300;
-    color: #86939E;
+    color: #fff;
     line-height: 24px;
   }
