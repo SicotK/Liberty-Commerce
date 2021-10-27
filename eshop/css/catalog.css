@@ -1,4 +1,11 @@
-
+body{
+    background-color: #514e57;
+    color:#fff;
+    font-family: monospace,serif;
+    letter-spacing: 0.05em;
+    margin-left: 20px;
+    margin-right: 20px;
+}
 #img{
     width: 430px;
     height: 330px;
@@ -9,6 +16,7 @@
     border-color: #514e57;
 }
 .container{
+    
     padding: 0;
     display: grid;
     align-items: center;
