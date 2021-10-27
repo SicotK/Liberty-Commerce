@@ -1,4 +1,9 @@
-
+body{
+  font-family: monospace,serif;
+    letter-spacing: 0.05em;
+    background-color: #514e57;
+}
+h1{color:white}
 .table{
   display: flex;
 }
@@ -21,4 +26,7 @@ table {
   }
   tr:nth-child(even) {
     background-color: #dddddd;
+  }
+  tr:nth-child(odd) {
+    background-color: #c5e7e3;
   }
