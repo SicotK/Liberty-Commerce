@@ -20,13 +20,11 @@ body{
     padding: 0;
     display: grid;
     align-items: center;
-    grid-template-columns: repeat(auto-fit,minmax(450px,1fr));
+    grid-template-columns: repeat(auto-fit,minmax(400px,1fr));
     grid-column-gap: 10px;
     grid-row-gap: 10px;
 }
 fieldset{
     border:10px inset rgb(30, 111, 165);
     width: 400px;
-    margin: auto;
-
 }
